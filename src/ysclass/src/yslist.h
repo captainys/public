@@ -186,6 +186,12 @@ protected:
 	void InitializeForRecycle(void);
 };
 
+template <class T>
+YsList <T> *YsList_LegacyAppend(YsList <T> *current,YsList <T> *neo)
+{
+	return YsList <T>::LegacyAppend(current,neo);
+}
+
 template <class T> YsList <T>::YsList()
 {
 	prv=NULL;
