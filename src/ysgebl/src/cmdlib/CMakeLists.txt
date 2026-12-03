@@ -6,7 +6,7 @@ endif()
 
 set(TARGET_NAME "geblcmdlib")
 set(IS_LIBRARY_PROJECT 1)
-set(LIB_DEPENDENCY geblkernel geblutil geblgui)
+set(LIB_DEPENDENCY geblkernel geblutil ysport)
 set(INCLUDE_DEPENDENCY)
 set(OWN_HEADER_PATH .)
 set(ADDITIONAL_HEADER_PATH)
